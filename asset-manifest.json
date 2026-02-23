@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Abhisri_Portfolio/static/css/main.df75ae74.css",
+    "main.js": "/Abhisri_Portfolio/static/js/main.c1a543bd.js",
+    "index.html": "/Abhisri_Portfolio/index.html",
+    "main.df75ae74.css.map": "/Abhisri_Portfolio/static/css/main.df75ae74.css.map",
+    "main.c1a543bd.js.map": "/Abhisri_Portfolio/static/js/main.c1a543bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df75ae74.css",
+    "static/js/main.c1a543bd.js"
+  ]
+}
